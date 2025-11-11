@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "workout-theme",
+      "description": "Main workout theme image.",
+      "imageUrl": "https://i.imgur.com/iutFcTi.jpeg",
+      "imageHint": "shadow soldiers"
+    },
+    {
+      "id": "dungeon-beginner",
+      "description": "Beginner dungeon theme.",
+      "imageUrl": "https://i.imgur.com/HzcXBIp.png",
+      "imageHint": "cave warrior"
+    },
+    {
+      "id": "dungeon-intermediate",
+      "description": "Intermediate dungeon theme.",
+      "imageUrl": "https://i.imgur.com/nqpA1UC.png",
+      "imageHint": "cavern battle"
+    },
+    {
+      "id": "dungeon-advanced",
+      "description": "Advanced dungeon theme.",
+      "imageUrl": "https://i.imgur.com/hsXbHbF.png",
+      "imageHint": "fiery landscape"
+    },
+    {
+      "id": "avatar-e",
+      "description": "E-Rank Avatar",
+      "imageUrl": "https://i.imgur.com/OSGLHe1.png",
+      "imageHint": "hooded figure"
+    },
+    {
+      "id": "avatar-d",
+      "description": "D-Rank Avatar",
+      "imageUrl": "https://i.imgur.com/8J0taDb.png",
+      "imageHint": "glowing eyes"
+    },
+    {
+      "id": "avatar-c",
+      "description": "C-Rank Avatar",
+      "imageUrl": "https://i.imgur.com/JXrwrnb.png",
+      "imageHint": "armored warrior"
+    },
+    {
+      "id": "avatar-b",
+      "description": "B-Rank Avatar",
+      "imageUrl": "https://i.imgur.com/xyqvf59.png",
+      "imageHint": "helmeted warrior"
+    },
+    {
+      "id": "avatar-a",
+      "description": "A-Rank Avatar",
+      "imageUrl": "https://i.imgur.com/4ljhQdc.png",
+      "imageHint": "elite knight"
+    },
+    {
+      "id": "avatar-s",
+      "description": "S-Rank Avatar",
+      "imageUrl": "https://i.imgur.com/179ObB9.png",
+      "imageHint": "formidable warrior"
+    }
+  ]
+}
